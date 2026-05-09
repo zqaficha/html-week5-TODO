@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo list</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+
+    <link rel="shortcut icon" href="./images/favicon-32x32.png" type="image/x-icon">
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+            <div class="input-wraper">
+                <input type="text" id="input" placeholder="Currently typing">
+                <!-- <button type="button" id="btn">Add</button> -->
+            </div>
+    <div class="mainDiv">
+        <div class="ul-div">
+            <ul class="Todos" id="todos"></ul>
+        </div>
+    
+        <div class="footer">
+            <!-- <p class="count" id="count"> you have <span>3</span> item left</p>
+              -->
+            <span class="count" id="count">you have <span>0</span> item left</span>
+            <div class="footerDiv">
+                <a class="footerA1" href="#">All</a>
+                <a class="footerA2" href="#">Active</a>
+                <a class="footerA2" href="#">Completed</a>
+            </div>
+            <span class="footerSpan" >Clear Completed</span>
+        </div>
+        
+    </div>
+            <div class="footerDiv2">
+                <a id="All" class="footerA1" href="#">All</a>
+                <a id="Active" class="footerA2" href="#">Active</a>
+                <a id="Completed" class="footerA2" href="#">Completed</a>
+            </div>
+
+            <p class="p">Drag and drop to reorder list</p>
+</body>
+</html>
